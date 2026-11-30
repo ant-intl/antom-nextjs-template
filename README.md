@@ -28,6 +28,9 @@ Webhook: Antom Gateway ─▶ POST /api/webhooks/antom ─▶ verify + update
 
 ## Environment Variables
 
+New to Antom? [Create an Antom merchant account](https://s.antom.com/joinVercel) before configuring your deployment.
+If you already have an account, open the [Antom Dashboard](https://dashboard.antom.com) to get your credentials.
+
 | Variable | Required | Exposed to Client | Description |
 |----------|:--------:|:-----------------:|-------------|
 | `ANTOM_CLIENT_ID` | ✅ | No | Merchant identifier from Antom Dashboard → Developer → Integration Settings |
